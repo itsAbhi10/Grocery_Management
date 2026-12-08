@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-noto-sans), system-ui, sans-serif;
+  --font-display: var(--font-baloo-2), system-ui, sans-serif;
+  --font-heading: var(--font-baloo-2), system-ui, sans-serif;
+
+  /* Official FreshCart Reference Palette */
+  --color-warm-cream: #F1EEEA;
+  --color-deep-olive: #31310F;
+  --color-muted-sage: #B1B69E;
+  --color-sand-beige: #DFD3B1;
+  --color-soft-taupe: #C7B3A2;
+  --color-fresh-green: #609E31;
+  --color-burnt-orange: #C74B13;
+  --color-golden-olive: #BFAE56;
+
+  /* Aliased semantic tokens across Customer, Shop & Admin portals */
+  --color-brand-green: var(--brand-green);
+  --color-brand-green-dark: var(--brand-green-dark);
+  --color-accent-turmeric: var(--accent-turmeric);
+  --color-canvas-cream: var(--canvas-cream);
+  --color-surface-white: var(--surface-white);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-mint-wash: var(--mint-wash);
+  --color-danger: var(--danger);
+  --color-danger-wash: var(--danger-wash);
+  --color-warning-wash: var(--warning-wash);
+  --color-warning-ink: var(--warning-ink);
+
+  /* shadcn semantic mappings */
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+
+:root {
+  --brand-green: #609E31;
+  --brand-green-dark: #31310F;
+  --accent-turmeric: #BFAE56;
+  --canvas-cream: #F1EEEA;
+  --surface-white: #FFFFFF;
+  --ink: #31310F;
+  --ink-muted: #5C5B44;
+  --mint-wash: #DFD3B1;
+  --danger: #C74B13;
+  --danger-wash: #F9E5DC;
+  --warning-wash: #DFD3B1;
+  --warning-ink: #31310F;
+
+  --background: #F1EEEA;
+  --foreground: #31310F;
+  --card: #FFFFFF;
+  --card-foreground: #31310F;
+  --popover: #FFFFFF;
+  --popover-foreground: #31310F;
+  --primary: #609E31;
+  --primary-foreground: #FFFFFF;
+  --secondary: #DFD3B1;
+  --secondary-foreground: #31310F;
+  --muted: #DFD3B1;
+  --muted-foreground: #5C5B44;
+  --accent: #DFD3B1;
+  --accent-foreground: #31310F;
+  --destructive: #C74B13;
+  --border: #C7B3A2;
+  --input: #C7B3A2;
+  --ring: #609E31;
+  --chart-1: #609E31;
+  --chart-2: #BFAE56;
+  --chart-3: #31310F;
+  --chart-4: #B1B69E;
+  --chart-5: #C74B13;
+  --radius: 0.75rem;
+  --sidebar: #31310F;
+  --sidebar-foreground: #F1EEEA;
+  --sidebar-primary: #609E31;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #609E31;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: rgba(241, 238, 234, 0.16);
+  --sidebar-ring: #609E31;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-[#F1EEEA] text-[#31310F] font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+}
+
+.parchi-card-shadow,
+.nitya-card-shadow {
+  box-shadow: 0px 1px 2px rgba(49, 49, 15, 0.06), 0px 4px 14px rgba(49, 49, 15, 0.05);
+}

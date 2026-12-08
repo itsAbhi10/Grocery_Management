@@ -1,0 +1,58 @@
+import type { List } from "@/lib/types";
+
+export const MOCK_LISTS: List[] = [
+  {
+    id: "list-monthly-main",
+    customerId: "cust-01",
+    title: "Monthly Household Ration",
+    source: "typed",
+    isSavedMonthly: true,
+    reminderDayOfMonth: 2,
+    lastOrderedAt: "2026-11-04T09:15:00.000Z",
+    createdAt: "2026-09-02T09:00:00.000Z",
+    lines: [
+      { id: "ll-01", rawText: "Aashirvaad Chakki Atta 10kg", matchedItemId: "item-01", quantity: 1, unit: "10 kg", confidence: "exact" },
+      { id: "ll-02", rawText: "Tata Sampann Toor Dal 1kg", matchedItemId: "item-11", quantity: 2, unit: "1 kg", confidence: "exact" },
+      { id: "ll-03", rawText: "Fortune Sunflower Oil 1L", matchedItemId: "item-21", quantity: 2, unit: "1 L", confidence: "exact" },
+      { id: "ll-04", rawText: "India Gate Basmati Rice 5kg", matchedItemId: "item-04", quantity: 1, unit: "5 kg", confidence: "exact" },
+      { id: "ll-05", rawText: "Tata Salt 1kg", matchedItemId: "item-29", quantity: 2, unit: "1 kg", confidence: "exact" },
+      { id: "ll-06", rawText: "Madhur Sugar 1kg", matchedItemId: "item-36", quantity: 2, unit: "1 kg", confidence: "exact" },
+      { id: "ll-07", rawText: "Tata Tea Gold 500g", matchedItemId: "item-46", quantity: 1, unit: "500 g", confidence: "exact" },
+      { id: "ll-08", rawText: "Amul Pure Cow Ghee 500ml", matchedItemId: "item-24", quantity: 1, unit: "500 ml", confidence: "likely" },
+    ],
+  },
+  {
+    id: "list-monthly-breakfast",
+    customerId: "cust-01",
+    title: "Weekly Dairy & Breakfast",
+    source: "catalogue",
+    isSavedMonthly: true,
+    reminderDayOfMonth: 10,
+    lastOrderedAt: "2026-11-24T08:00:00.000Z",
+    createdAt: "2026-10-01T08:00:00.000Z",
+    lines: [
+      { id: "ll-09", rawText: "Amul Taaza Milk 1L", matchedItemId: "item-39", quantity: 2, unit: "1 L", confidence: "exact" },
+      { id: "ll-10", rawText: "Harvest Gold Atta Bread", matchedItemId: "item-44", quantity: 1, unit: "400 g", confidence: "exact" },
+      { id: "ll-11", rawText: "Amul Butter 100g", matchedItemId: "item-41", quantity: 1, unit: "100 g", confidence: "exact" },
+      { id: "ll-12", rawText: "Farm Fresh Eggs 12 pcs", matchedItemId: "item-45", quantity: 1, unit: "12 pcs", confidence: "exact" },
+      { id: "ll-13", rawText: "Poha Thick 1kg", matchedItemId: "item-09", quantity: 1, unit: "1 kg", confidence: "likely" },
+    ],
+  },
+  {
+    id: "list-monthly-home",
+    customerId: "cust-01",
+    title: "Home Cleaning & Personal",
+    source: "photo",
+    isSavedMonthly: true,
+    reminderDayOfMonth: 15,
+    lastOrderedAt: "2026-11-15T11:30:00.000Z",
+    createdAt: "2026-10-15T11:00:00.000Z",
+    lines: [
+      { id: "ll-14", rawText: "Surf Excel Easy Wash 1kg", matchedItemId: "item-54", quantity: 1, unit: "1 kg", confidence: "exact" },
+      { id: "ll-15", rawText: "Vim Dishwash Gel 500ml", matchedItemId: "item-55", quantity: 1, unit: "500 ml", confidence: "exact" },
+      { id: "ll-16", rawText: "Lizol Floor Cleaner 1L", matchedItemId: "item-56", quantity: 1, unit: "1 L", confidence: "exact" },
+      { id: "ll-17", rawText: "Colgate Strong Teeth 200g", matchedItemId: "item-58", quantity: 2, unit: "200 g", confidence: "exact" },
+      { id: "ll-18", rawText: "Loose green cardamom 50g", quantity: 1, unit: "50 g", confidence: "unmatched", note: "Shop will confirm price" },
+    ],
+  },
+];
