@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-hind), system-ui, sans-serif;
+  --font-display: var(--font-palanquin-dark), system-ui, sans-serif;
+  --font-heading: var(--font-palanquin-dark), system-ui, sans-serif;
+
+  /* Dukaan Signboard Reference Palette (Direction 2) */
+  --color-chalk-enamel: #F9FAF8;
+  --color-counter-white: #FFFFFF;
+  --color-iron-teal: #132A2E;
+  --color-slate-mist: #4A6163;
+  --color-signboard-teal: #0F766E;
+  --color-haldi-sticker: #F59E0B;
+  --color-chilli-alert: #9A3412;
+  --color-enamel-wash: #E6F1EF;
+
+  /* Aliased semantic tokens across Customer, Shop & Admin portals */
+  --color-brand-green: var(--brand-green);
+  --color-brand-green-dark: var(--brand-green-dark);
+  --color-accent-turmeric: var(--accent-turmeric);
+  --color-canvas-cream: var(--canvas-cream);
+  --color-surface-white: var(--surface-white);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-mint-wash: var(--mint-wash);
+  --color-danger: var(--danger);
+  --color-danger-wash: var(--danger-wash);
+  --color-warning-wash: var(--warning-wash);
+  --color-warning-ink: var(--warning-ink);
+
+  /* shadcn semantic mappings */
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+
+:root {
+  --brand-green: #0F766E;
+  --brand-green-dark: #132A2E;
+  --accent-turmeric: #F59E0B;
+  --canvas-cream: #F9FAF8;
+  --surface-white: #FFFFFF;
+  --ink: #132A2E;
+  --ink-muted: #4A6163;
+  --mint-wash: #E6F1EF;
+  --danger: #9A3412;
+  --danger-wash: #FDEEE8;
+  --warning-wash: #FEF3C7;
+  --warning-ink: #78350F;
+
+  --background: #F9FAF8;
+  --foreground: #132A2E;
+  --card: #FFFFFF;
+  --card-foreground: #132A2E;
+  --popover: #FFFFFF;
+  --popover-foreground: #132A2E;
+  --primary: #0F766E;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E6F1EF;
+  --secondary-foreground: #132A2E;
+  --muted: #E6F1EF;
+  --muted-foreground: #4A6163;
+  --accent: #F59E0B;
+  --accent-foreground: #132A2E;
+  --destructive: #9A3412;
+  --border: #C5D4D2;
+  --input: #9DB4B1;
+  --ring: #0F766E;
+  --chart-1: #0F766E;
+  --chart-2: #F59E0B;
+  --chart-3: #132A2E;
+  --chart-4: #4A6163;
+  --chart-5: #9A3412;
+  --radius: 0.625rem;
+  --sidebar: #132A2E;
+  --sidebar-foreground: #F9FAF8;
+  --sidebar-primary: #0F766E;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #0F766E;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: rgba(249, 250, 248, 0.16);
+  --sidebar-ring: #0F766E;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-normal;
+  }
+}
+
+.parchi-card-shadow,
+.nitya-card-shadow {
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+.signboard-band {
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+}
